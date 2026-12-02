@@ -45,7 +45,7 @@ def quotes(items):
     track = ''.join(cards)
     return f'<div class="carousel"><div class="car-track">{track}{track}</div></div>'
 
-def timeline(groups, l1='Live with Shreya', l2='Recorded, at your pace'):
+def timeline(groups, l1='Live Q&A with Shreya', l2='Recorded, at your pace'):
     out = ['<div class="weeks">']
     for g in groups:
         phase, items = g[0], g[1]
@@ -166,7 +166,7 @@ launchpad_body = f"""
 
 <section class="sec" id="schedule">
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Your eight weeks</span><h2>What you learn, and what you ask about.</h2><p>Modules drop weekly. Every Sunday Q&amp;A is recorded too, so a missed Sunday is never a missed week.</p></div>
+    <div class="head"><span class="eyebrow">Your eight weeks</span><h2>What you learn, and what you ask about.</h2><p>Modules drop weekly. Every Sunday Q&amp;A is recorded too, so a missed Sunday is never a missed week. The Q&amp;As are group sessions. The only 1:1 call with Shreya is the clarity call in Launchpad Plus.</p></div>
     {timeline([('', [
       ('WEEK 1','Career Clarity','Your strategy doc and where to start',['Profile Personalisation','Profile Asset Mapping','Niche Discovery','Strategy Doc Walkthrough']),
       ('WEEK 2','Remote Skills & Setup','Stack, workspace, payments and invoicing',['Async Work Skills','Global Communication','Payments & Invoicing','Leo 101']),
@@ -285,7 +285,7 @@ launchpad_body = f"""
 
 <section class="sec soft" id="pricing">
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Which seat is yours?</span><h2>Two seats. Three questions to pick the right one.</h2><p>Launchpad and Launchpad Plus are the same eight weeks. The only difference: Plus adds a 1:1 call with Shreya before you start, to lock the role or client you are going after. Answer these three honestly to know whether you need that call.</p></div>
+    <div class="head"><span class="eyebrow">Which seat is yours?</span><h2>Two seats. Three questions to pick the right one.</h2><p>Launchpad and Launchpad Plus are the same eight weeks. The only difference: Plus adds one 1:1 call with Shreya before you start, to lock the role or client you are going after. It is the only one-to-one call in the program. Answer these three honestly to know whether you need that call.</p></div>
     <div class="qs">
       <div class="card reveal"><span class="num">1</span><div><p>Can you name the exact role, or the exact kind of client, you are going after, in one sentence?</p><span class="yn">Yes or no?</span></div></div>
       <div class="card reveal"><span class="num">2</span><div><p>Are your CV and LinkedIn already written for that one role, not for everyone?</p><span class="yn">Yes or no?</span></div></div>
@@ -308,11 +308,12 @@ launchpad_body = f"""
       <div class="tier hot reveal">
         <span class="pop">Most people start here</span>
         <h3>Launchpad Plus</h3><p class="for">For you if any answer to those three questions was a no.</p>
-        {ul(['Everything in Launchpad, plus:','A 1:1 clarity call with Shreya to lock your niche and positioning','Your roadmap built with you in that call, not from a template','Your profile reviewed against that roadmap','Community, 24 hr Q&A and certificate'])}
+        {ul(['Everything in Launchpad, plus:','One 1:1 clarity call with Shreya to lock your niche and positioning','Your roadmap built with you in that call, not from a template','Your profile reviewed against that roadmap','Community, 24 hr Q&A and certificate'])}
         <div class="price"><s>₹1,13,000</s><b>₹42,000 <small>+ GST</small></b></div>
         {buy(LP_PLUS,'Lock my seat →','launchpad_plus')}
       </div>
     </div>
+    <p class="note">Launchpad Plus includes one 1:1 call with Shreya. It is the only one-to-one call in the program. Every other session with her is a group live Q&amp;A.</p>
   </div>
 </section>
 
@@ -340,7 +341,7 @@ launchpad_body = f"""
       ('Are there live classes I have to attend?','No. All the teaching is recorded and released weekly, so you learn whenever it suits you. The only live commitments are the eight Sunday Q&As and the two bonus sessions, and every one of those is recorded as well.'),
       ('What actually happens in a Sunday Q&A?','You bring questions from that week’s lessons and from your own work in progress: your CV, your LinkedIn, an outreach message that got no reply, a role you are unsure about. Shreya answers them live. It is a working session, not a lecture.'),
       ('What if I miss a Sunday?','The recording goes up the same day, and you can drop your question into the 24 hour Q&A channel instead. You will not be behind.'),
-      ('Launchpad or Launchpad Plus: which one should I choose?','Both are the same eight weeks. Plus adds a 1:1 call with Shreya before you start. If you can already name your target role, your CV and LinkedIn are written for it, and you have been applying for it, Launchpad is enough. If any of those is a no, take Plus: the call fixes your direction before you spend eight weeks in the wrong one.'),
+      ('Launchpad or Launchpad Plus: which one should I choose?','Both are the same eight weeks. Plus adds one 1:1 call with Shreya before you start, the only one-to-one call in the program. If you can already name your target role, your CV and LinkedIn are written for it, and you have been applying for it, Launchpad is enough. If any of those is a no, take Plus: the call fixes your direction before you spend eight weeks in the wrong one.'),
       ('Do I keep access after eight weeks?','Yes. The Resource Hub, the templates and the recordings stay with you, and you stay in the alumni community where opportunities get referred forward.')])}
   </div>
 </section>
