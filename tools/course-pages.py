@@ -108,7 +108,7 @@ PAGE = """<!DOCTYPE html>
 <body data-page="{slug}">
 <header class="ctop">
   <div class="in">
-    <a class="back" href="./#outcomes">{back_ic}<span>Back to all cohorts</span></a>
+    <a class="back" href="{back_href}">{back_ic}<span>{back_label}</span></a>
     <a class="logo" href="./" aria-label="LeepX home"><img src="assets/logo-primary.png" alt="LeepX" /></a>
     <a class="btn btn-primary btn-sm nav-enrol" href="{cta_href}"{cta_attrs}>{cta_short}</a>
   </div>
@@ -1017,6 +1017,129 @@ mc_body = f"""
 </section>
 """
 
+# ===================================================================== PRODUCT MANAGEMENT MASTERCLASS
+PMC_URL = 'https://academy.theleepx.com/web/checkout/6b125e590264753b29bd0964'
+
+pmc_body = f"""
+<section class="chero compact" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Sunday, 10 January 2027 · live on Zoom</span>
+    <h1>Breaking Into <span class="hl">Global Product Roles</span> in 2027.</h1>
+    <p class="lead">AI now helps with research, PRDs, prioritisation and roadmaps, and the people who learn to work with it will move faster than those who do not. One focused live session on breaking into product roles with global companies, from someone who has done it.</p>
+    <div class="acts"><a class="btn btn-primary" href="{PMC_URL}" target="_blank" rel="noopener" data-buy="masterclass_pm">Reserve my spot →</a><a class="btn btn-ghost" href="#learn">See what you learn</a></div>
+    <div class="chips">{chips([('hourglass','2 to 2.5 hours, live'),('gift','AI PM Starter Kit included'),('video','7-day replay')])}</div>
+  </div>
+</section>
+
+<section class="sec" id="learn">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">What you will learn</span><h2>Not another theoretical Product Management workshop.</h2><p>No session spent explaining what a Product Manager does, and no generic list of AI tools you could have Googled. Career strategy, real-world product workflows and practical AI applications in one focused session, so you know not just what to learn, but why it matters and where to start.</p></div>
+    {rail([
+      ('compass','Breaking into product roles','From the industry or role you are in right now'),
+      ('trending-up','Scaling up in your product career','From associate all the way to leadership'),
+      ('wrench','Tools you can start using right away','The ones that actually earn a place in the workflow'),
+      ('bot','How AI fits a product manager’s day','Where it sits in the day-to-day workflow'),
+      ('target','Prioritising features and building roadmaps with AI','Research, PRDs, prioritisation and roadmaps')])}
+  </div>
+</section>
+
+<section class="sec soft" id="why">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Why product management</span><h2>Why consider a product career in 2027?</h2><p>With AI lowering the technical barriers to building products, there is a real opening for professionals from diverse backgrounds to enter this space.</p></div>
+    {inc([
+      ('globe','High-paying global and remote roles','Access to career opportunities with companies worldwide'),
+      ('graduation-cap','No coding or technical degree required','A career path that does not necessarily need either'),
+      ('refresh-cw','Skills that transfer','Across healthcare, education, finance, e-commerce, SaaS and other industries'),
+      ('rocket','A way in from where you are','From marketing, operations, sales, customer success and project management'),
+      ('award','A pathway to leadership','Global roles with fast-growing, high-paying startups and companies')])}
+  </div>
+</section>
+
+<section class="sec lilac" id="kit">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Included with your registration</span><h2>The AI Product Manager Starter Kit.</h2><p>Yours with your seat, to keep using after the session.</p></div>
+    {inc([
+      ('map-pin','Product Management Career Roadmap','From breaking into the industry to progressing into leadership'),
+      ('wrench','AI Tools Directory','A curated collection of tools for different stages of the product lifecycle'),
+      ('bot','Product Management Prompt Library','Practical prompts for research, PRDs, prioritisation and roadmaps'),
+      ('square-check','Product Manager Skills Checklist','Identify your existing skills and the gaps you need to address'),
+      ('video','7-day Replay Access','Revisit the session and practise at your own pace')])}
+  </div>
+</section>
+
+<section class="sec" id="fit">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Be honest with yourself</span><h2>Who this masterclass is and is not for.</h2></div>
+    <div class="fornot">
+      <div class="fn yes reveal"><h3>{ic('check')} This is for you if</h3>{ul([
+        'You are a fresher or student who wants to break into product roles',
+        'You are switching from operations, sales, support or another non-tech role',
+        'You are a working professional or PM who wants to add AI to your workflow',
+        'You are returning to work after a career gap'])}</div>
+      <div class="fn no reveal"><h3>{ic('circle-off')} This is not for you if</h3>{ul([
+        'You want a theory lecture on what a Product Manager does',
+        'You want a generic list of AI tools',
+        'You cannot yet use basic tools like Google Workspace',
+        'You expect a full course: this is one standalone session'],'circle-off')}</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" id="host">
+  <div class="wrap host">
+    <img class="reveal" src="assets/course/mc-shreya.jpg" alt="Shreya Mahendru" />
+    <div>
+      <div class="head"><span class="eyebrow">Meet your host</span><h2>Taught by Shreya Mahendru.</h2></div>
+      {ticks([
+        ('Most recently in a Product Leadership role at a US company, working remotely',''),
+        ('Has led complex projects for global companies, with products reaching millions of users',''),
+        ('Has worked with Domino’s, NASA, Labster, Steer Health, Sweathead and more',''),
+        ('Has seen first-hand which parts of the job Gen and Agentic AI are already automating',''),
+        ('Knows what global companies expect from people in distributed remote teams','')])}
+      <p class="note">“I wish someone had sat me down at the beginning of my career and explained what Product Management could do for me, how global hiring works and which skills were actually worth my time. That is the session I am trying to create for you.”</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Questions, answered</span><h2>Questions about the masterclass.</h2></div>
+    {faq([
+      ('When is it, and how long?','Sunday, 10 January 2027, live on Zoom. The session runs about 2 to 2.5 hours, with a live Q&A at the end. The start time will be announced and sent to everyone who registers.'),
+      ('Do I need prior experience?','No. The session is beginner-friendly and useful for working professionals too. If you cannot yet use basic tools like Google Workspace, this session may not be for you.'),
+      ('What if I cannot attend live?','The replay is shared with everyone who registers, and stays available for 7 days.'),
+      ('Is this the full course?','No. This is a standalone masterclass.')])}
+  </div>
+</section>
+"""
+
+# ===================================================================== MASTERCLASS CHOOSER (theleepx.com/masterclasses)
+# Each card hides its button on its own from `until` (YYYY-MM-DD, India time). Update dates here when a session moves.
+MASTERCLASSES = [
+    dict(key='global', href='masterclass', until='2026-12-13', when='Sat 12 Dec · 4 to 6 PM IST',
+         title='Unlock Global Remote Careers',
+         who='For anyone who wants to work with global companies, in any field.',
+         points=['Build an industry-ready profile and CV', 'Apply strategically and get shortlisted', 'Where legit remote jobs are actually posted'],
+         meta='2 hours, live · freebies included'),
+    dict(key='product', href='product-masterclass', until='2027-01-11', when='Sun 10 Jan 2027 · live on Zoom',
+         title='Breaking Into Global Product Roles in 2027',
+         who='For freshers, career switchers and PMs who want product roles with global companies.',
+         points=['Break into product from the role you are in now', 'How AI fits a product manager’s daily workflow', 'Prioritise features and build roadmaps with AI'],
+         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
+]
+
+def mc_card(m):
+    return (f'<div class="tier mc reveal" data-until="{m["until"]}">'
+            f'<span class="pop">{esc(m["when"])}</span>'
+            f'<h3>{esc(m["title"])}</h3><p class="for">{esc(m["who"])}</p>'
+            f'{ul(m["points"])}'
+            f'<p class="meta">{esc(m["meta"])}</p>'
+            f'<a class="btn btn-primary" href="{m["href"]}" data-pick="{m["key"]}">See this masterclass →</a>'
+            f'</div>')
+
+HUB_TITLE = 'Live masterclasses with Shreya Mahendru · LeepX'
+HUB_DESC = 'Two live masterclasses with Shreya Mahendru: Unlock Global Remote Careers, and Breaking Into Global Product Roles in 2027. Pick the one that fits where you want to go.'
+
 COURSES = [
     dict(file='remote-launchpad.html', slug='launchpad',
          title='Remote Launchpad · 8 weeks to a global remote career · LeepX',
@@ -1052,14 +1175,75 @@ COURSES = [
          cta_short='Reserve my spot →', mcta_small='Sat 12 Dec · 4 to 6 PM IST · live',
          final_h='Your global career starts with one decision.',
          final_p='Join Unlock Global Remote Careers and take the first step towards working with companies across the world. Live session, freebies included.',
-         final_cta='Reserve my spot →', final_href=MC_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass"', cta_href=MC_URL, body=mc_body),
+         final_cta='Reserve my spot →', final_href=MC_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass"', cta_href=MC_URL, body=mc_body,
+         back_href='masterclasses', back_label='All masterclasses'),
+    dict(file='product-masterclass.html', slug='masterclass_pm',
+         title='Breaking Into Global Product Roles in 2027 · live masterclass with Shreya Mahendru · LeepX',
+         desc='Sunday, 10 January 2027, live on Zoom. One focused session on breaking into product roles with global companies and using AI in the product workflow. Starter kit and 7-day replay included.',
+         cta_short='Reserve my spot →', mcta_small='Sun 10 Jan · live on Zoom',
+         final_h='2027 can be the year you actually start preparing.',
+         final_p='Not another year of saving career advice, bookmarking AI tools and wondering what your next move should be. Start with one Sunday.',
+         final_cta='Reserve my spot →', final_href=PMC_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass_pm"', cta_href=PMC_URL, body=pmc_body,
+         back_href='masterclasses', back_label='All masterclasses'),
 ]
 
 for c in COURSES:
     out = PAGE.format(
         title=esc(c['title']), desc=esc(c['desc']), slug=c['slug'],
-        back_ic=BACK, cta_short=esc(c['cta_short']), cta_href=c['cta_href'], cta_attrs=(' target="_blank" rel="noopener"' if c['cta_href'].startswith('http') else ''), mcta_small=esc(c['mcta_small']),
+        back_ic=BACK, back_href=c.get('back_href', './#outcomes'), back_label=esc(c.get('back_label', 'Back to all cohorts')), cta_short=esc(c['cta_short']), cta_href=c['cta_href'], cta_attrs=(' target="_blank" rel="noopener"' if c['cta_href'].startswith('http') else ''), mcta_small=esc(c['mcta_small']),
         final_h=esc(c['final_h']), final_p=esc(c['final_p']), final_cta=esc(c['final_cta']),
         final_href=c['final_href'], final_attrs=c['final_attrs'], body=c['body'])
     (ROOT / c['file']).write_text(out)
     print('wrote', c['file'], len(out), 'chars')
+
+
+# ---- masterclass chooser page
+HEAD = PAGE[:PAGE.index('<body')]
+hub = HEAD.format(title=esc(HUB_TITLE), desc=esc(HUB_DESC)) + f"""<body data-page="masterclasses">
+<header class="ctop">
+  <div class="in">
+    <a class="back" href="./">{BACK}<span>Back to LeepX</span></a>
+    <a class="logo" href="./" aria-label="LeepX home"><img src="assets/logo-primary.png" alt="LeepX" /></a>
+    <span></span>
+  </div>
+</header>
+
+<section class="chero compact" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Live masterclasses with Shreya Mahendru</span>
+    <h1>Pick your <span class="hl">masterclass.</span></h1>
+    <p class="lead">Two live sessions, two different goals. Choose the one that matches where you want to go.</p>
+  </div>
+</section>
+
+<section class="sec" id="pick" style="padding-top:8px">
+  <div class="wrap">
+    <div class="tiers mcs">{''.join(mc_card(m) for m in MASTERCLASSES)}</div>
+    <p class="note center">Not sure which one fits? {ASSESS}.</p>
+  </div>
+</section>
+
+<div class="cfoot" style="padding-bottom:28px"><span>© 2026 LeepX · Job-ready, not job-guaranteed.</span><span><a href="./">Home</a><a href="assess">Free assessment</a><a href="terms">Terms</a><a href="privacy">Privacy</a></span></div>
+
+<script src="js/config.js"></script>
+<script src="js/track.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/fab.js"></script>
+<script>
+  document.querySelectorAll('[data-ic]').forEach(e=>{{ e.innerHTML=LX.icon(e.dataset.ic,20); }});
+  document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));
+  // A session that has passed: grey the card and switch the button off.
+  document.querySelectorAll('.tier[data-until]').forEach(c=>{{
+    if(new Date() < new Date(c.dataset.until+'T00:00:00+05:30')) return;
+    c.classList.add('over'); c.querySelector('.pop').textContent='Session over';
+    const b=c.querySelector('.btn'); b.textContent='Next date coming soon'; b.removeAttribute('href'); b.setAttribute('aria-disabled','true');
+  }});
+  document.querySelectorAll('a[data-pick]').forEach(a=>a.addEventListener('click',()=>{{ window.lxTrack&&lxTrack('masterclass_pick',{{which:a.dataset.pick}}); }}));
+  window.lxTrack&&lxTrack('course_page_view',{{course:'masterclasses'}});
+  const bar=document.querySelector('.ctop'); const stick=()=>bar.classList.toggle('stuck',scrollY>12); addEventListener('scroll',stick,{{passive:true}}); stick();
+</script>
+</body>
+</html>
+"""
+(ROOT / 'masterclasses.html').write_text(hub)
+print('wrote masterclasses.html', len(hub), 'chars')

@@ -181,6 +181,16 @@
 .tier .price b{display:block;font-size:34px;letter-spacing:-.03em;line-height:1.1}
 .tier .price b small{font-size:15px;font-weight:600;color:var(--n-600);letter-spacing:0}
 .tier .btn{margin-top:18px;width:100%}
+/* masterclass chooser cards */
+.tiers.mcs{margin-top:28px}
+.tier.mc{padding-top:38px}
+@media(min-width:861px){.tier.mc h3{min-height:2.45em}}
+@media(max-width:860px){.tiers.mcs{gap:34px}}
+.tier.mc .meta{margin-top:auto;padding-top:22px;font-family:'JetBrains Mono',monospace;font-size:12.5px;font-weight:700;color:var(--n-600);line-height:1.5}
+.tier.mc.over{background:var(--n-50)}
+.tier.mc.over h3,.tier.mc.over .for,.tier.mc.over li{color:var(--n-500)}
+.tier.mc.over .pop{background:var(--n-200);border-color:var(--n-400);color:var(--n-600)}
+.tier.mc.over .btn{background:var(--n-200);color:var(--n-600);box-shadow:none;pointer-events:none;cursor:default}
 .price2{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;margin-top:44px}
 @media(max-width:860px){.price2{grid-template-columns:1fr}}
 .receipt{background:#fff;border:1px solid var(--n-200);border-radius:26px;padding:14px 28px;display:flex;flex-direction:column;justify-content:center}
