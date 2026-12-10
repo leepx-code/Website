@@ -1085,7 +1085,22 @@ pmc_body = f"""
   </div>
 </section>
 
-<section class="sec soft" id="host">
+<section class="sec soft" id="voices">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">What our learners say</span><h2>Real people. Real turning points.</h2><p>From learners who attended Shreya’s earlier LeepX masterclasses.</p></div>
+  </div>
+  {quotes([
+    ('Learner','I always wanted to work with global companies, but I didn’t know where to start. Shreya gave me the right guidance, and today I feel confident applying for international opportunities.','Ananya','LeepX masterclass attendee',''),
+    ('Learner','The session was incredibly insightful and well-structured. Shreya’s teaching style is calm, patient and highly engaging, she addressed all our questions with clarity and care. I highly recommend this workshop to anyone actively seeking a job switch or upgrade.','Krushali','LeepX masterclass attendee',''),
+    ('Learner','I finally understood what recruiters are looking for. The feedback and mentorship helped me improve my profile and apply with confidence.','Jannet S.','LeepX masterclass attendee',''),
+    ('Learner','Thank you Shreya for all your insights and valuable feedback. Appreciate how you respected our time as well and were very careful and kind about every feedback you provided. Thanks again.','Karanpreet','LeepX masterclass attendee',''),
+  ])}
+  <div class="wrap"><p class="swipe center">Straight from the DMs · swipe →</p></div>
+  <div class="shots">{''.join(f'<img src="assets/course/mc-shot-{i}.jpg" alt="Learner message" loading="lazy" />' for i in range(1,6))}</div>
+  <div class="wrap"><p class="note center">Unedited screenshots, shared with permission. Names hidden for privacy. Individual results depend on individual effort. This masterclass does not guarantee a job.</p></div>
+</section>
+
+<section class="sec" id="host">
   <div class="wrap host">
     <img class="reveal" src="assets/course/mc-shreya.jpg" alt="Shreya Mahendru" />
     <div>
@@ -1101,7 +1116,7 @@ pmc_body = f"""
   </div>
 </section>
 
-<section class="sec" id="faq">
+<section class="sec soft" id="faq">
   <div class="wrap">
     <div class="head c"><span class="eyebrow">Questions, answered</span><h2>Questions about the masterclass.</h2></div>
     {faq([
