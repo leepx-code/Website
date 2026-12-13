@@ -891,14 +891,14 @@ pm_body = f"""
 
 
 # ===================================================================== MASTERCLASS (free live session)
-MC_URL = 'https://academy.theleepx.com/web/checkout/6af8a2f1092a3ac3861ea630'
+MC_URL = 'https://academy.theleepx.com/l/ef745d31c7'
 
 mc_body = f"""
 <section class="chero compact" id="top">
   <div class="wrap">
-    <span class="eyebrow">Saturday, 12 December · 4 to 6 PM IST · live</span>
+    <span class="eyebrow">Sunday, 17 January 2027 · 10 AM IST · live</span>
     <h1>Unlock <span class="hl">Global Remote Careers.</span></h1>
-    <p class="lead">Learn how to stand out, get shortlisted, and land opportunities with global companies. Two live hours on building an industry-ready profile, applying strategically, and unlocking roles worldwide. No generic advice, just practical steps you can use the same night.</p>
+    <p class="lead">Learn how to stand out, get shortlisted, and land opportunities with global companies. Two live hours on building an industry-ready profile, applying strategically, and unlocking roles worldwide. No generic advice, just practical steps you can use the same day.</p>
     <div class="acts"><a class="btn btn-primary" href="{MC_URL}" target="_blank" rel="noopener" data-buy="masterclass">Reserve my spot →</a><a class="btn btn-ghost" href="#learn">See what you learn</a></div>
     <div class="chips">{chips([('hourglass','2 hours, live'),('gift','Freebies included'),('message-circle','Ask questions live')])}</div>
   </div>
@@ -1131,7 +1131,7 @@ pmc_body = f"""
 # ===================================================================== MASTERCLASS CHOOSER (theleepx.com/masterclasses)
 # Each card hides its button on its own from `until` (YYYY-MM-DD, India time). Update dates here when a session moves.
 MASTERCLASSES = [
-    dict(key='global', href='masterclass', until='2026-12-13', when='Sat 12 Dec · 4 to 6 PM IST',
+    dict(key='global', href='masterclass', until='2027-01-18', when='Sun 17 Jan 2027 · 10 AM IST',
          title='Unlock Global Remote Careers',
          who='For anyone who wants to work with global companies, in any field.',
          points=['Build an industry-ready profile and CV', 'Apply strategically and get shortlisted', 'Where legit remote jobs are actually posted'],
@@ -1186,8 +1186,8 @@ COURSES = [
          final_cta='Join the program →', final_href=PM_BUY, final_attrs='target="_blank" rel="noopener" data-buy="pm"', cta_href=PM_BUY, body=pm_body),
     dict(file='masterclass.html', slug='masterclass',
          title='Unlock Global Remote Careers · live masterclass with Shreya Mahendru · LeepX',
-         desc='Saturday, 12 December, 4 to 6 PM IST, live. Two hours on building an industry-ready profile, applying strategically and unlocking roles with global companies. Freebies included. Live only, no recording.',
-         cta_short='Reserve my spot →', mcta_small='Sat 12 Dec · 4 to 6 PM IST · live',
+         desc='Sunday, 17 January 2027, 10 AM IST, live. Two hours on building an industry-ready profile, applying strategically and unlocking roles with global companies. Freebies included. Live only, no recording.',
+         cta_short='Reserve my spot →', mcta_small='Sun 17 Jan · 10 AM IST · live',
          final_h='Your global career starts with one decision.',
          final_p='Join Unlock Global Remote Careers and take the first step towards working with companies across the world. Live session, freebies included.',
          final_cta='Reserve my spot →', final_href=MC_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass"', cta_href=MC_URL, body=mc_body,

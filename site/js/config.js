@@ -19,7 +19,7 @@ window.LEEPX_CONFIG = {
   WAITLIST_URL: '',
   // Floating "Upcoming Masterclass" button. Hidden automatically from MASTERCLASS_UNTIL (YYYY-MM-DD, India time). Empty URL = no button.
   MASTERCLASS_URL: 'masterclasses',
-  MASTERCLASS_UNTIL: '2027-01-11',
+  MASTERCLASS_UNTIL: '2027-01-18',
   COMMUNITY_URL: 'https://academy.theleepx.com/l/ad00303ec0',
 
   // Visitor tracking. Empty = off.
