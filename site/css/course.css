@@ -181,29 +181,44 @@
 .tier .price b{display:block;font-size:34px;letter-spacing:-.03em;line-height:1.1}
 .tier .price b small{font-size:15px;font-weight:600;color:var(--n-600);letter-spacing:0}
 .tier .btn{margin-top:18px;width:100%}
-/* masterclass chooser cards: rows (title, who, points, details, button) line up across cards via subgrid */
-.tiers.mcs{margin-top:8px;gap:0 18px;align-items:stretch}
-.tier.mc{margin-top:34px;padding:36px 28px 28px}
-.tier.mc h3{font-size:22px;line-height:1.22;letter-spacing:-.015em}
-.tier.mc .for{margin-top:10px;font-size:14.5px;line-height:1.5}
-.tier.mc ul{margin-top:18px;padding-top:18px;border-top:1px solid var(--n-200);gap:11px;align-content:start}
-.tier.mc li{font-size:14.5px}
-.tier.mc .meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-content:flex-start;font-size:13px;font-weight:700;color:var(--n-700);line-height:1.3}
-.tier.mc .meta span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.tier.mc .meta .ic{display:inline-flex;color:var(--purple)}
-.tier.mc .meta svg{width:15px;height:15px}
-.tier.mc .btn{margin-top:22px}
-@supports (grid-template-rows:subgrid){
-  .tier.mc{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:0;align-content:start}
-  .tier.mc .btn{align-self:end}
-}
-@media(max-width:1000px){.tiers.mcs.n3{grid-template-columns:1fr;max-width:620px;margin-left:auto;margin-right:auto}}
-@media(min-width:1001px){.tiers.mcs.n3{grid-template-columns:repeat(3,1fr)}.tiers.mcs.n3 .tier.mc{padding:34px 24px 24px}.tiers.mcs.n3 .tier.mc h3{font-size:20px}}
-.tier.mc.over{background:var(--n-50)}
-.tier.mc.over h3,.tier.mc.over .for,.tier.mc.over li,.tier.mc.over .meta{color:var(--n-500)}
-.tier.mc.over .meta .ic,.tier.mc.over li .ic{color:var(--n-400)}
-.tier.mc.over .pop{background:var(--n-200);border-color:var(--n-400);color:var(--n-600)}
-.tier.mc.over .btn{background:var(--n-200);color:var(--n-600);box-shadow:none;pointer-events:none;cursor:default}
+/* masterclass chooser: event-pass cards in the ticket style. Rows line up across cards via subgrid. */
+.passes{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px;margin-top:4px}
+.passes.n2{grid-template-columns:repeat(2,1fr);max-width:780px;margin-left:auto;margin-right:auto}
+.passes.n1{grid-template-columns:1fr;max-width:400px;margin-left:auto;margin-right:auto}
+@media(max-width:1000px){.passes,.passes.n2{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto}}
+.pass{position:relative;margin-top:30px;background:#fff;border:1.5px solid var(--ink);border-radius:24px;box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;transition:transform .25s var(--bounce),box-shadow .25s var(--ease)}
+@supports (grid-template-rows:subgrid){.pass{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:0}}
+.pass:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.pass-top{padding:22px 22px 24px;border-radius:22px 22px 0 0;border-bottom:1.5px dashed var(--ink);background:var(--p-100)}
+.pass.t-amber .pass-top{background:var(--amber-soft)}
+.pass.t-teal .pass-top{background:var(--teal-soft)}
+.pass-when{display:flex;align-items:center;gap:12px}
+.pass-when .cal{flex:none;width:66px;border:1.5px solid var(--ink);border-radius:12px;overflow:hidden;background:#fff;text-align:center;line-height:1}
+.pass-when .cal i{display:block;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.06em;background:var(--lime);padding:5px 0 4px;border-bottom:1.5px solid var(--ink)}
+.pass-when .cal b{display:block;font-size:25px;font-weight:800;letter-spacing:-.03em;padding:6px 0 7px}
+.pass-when div{display:grid;gap:4px}
+.pass-when strong{font-size:15.5px;font-weight:800;line-height:1.1}
+.pass-when div span{font-size:13px;font-weight:600;color:var(--n-700);line-height:1.2}
+.pass h3{font-size:21px;line-height:1.2;letter-spacing:-.015em;margin-top:18px;text-wrap:balance}
+.pass .for{padding:0 22px;margin-top:20px;font-size:14.5px;line-height:1.5;color:var(--n-600)}
+.pass ul{list-style:none;padding:0 22px;margin-top:14px;display:grid;gap:9px;align-content:start}
+.pass li{display:flex;gap:10px;font-size:14.5px;line-height:1.4;font-weight:600;color:var(--ink)}
+.pass li .ic{flex:none;display:inline-flex;color:var(--teal);margin-top:1px}
+.pass li svg{width:18px;height:18px}
+.pass .stats{margin:20px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pass .stats span{display:grid;justify-items:center;align-content:start;gap:6px;padding:11px 4px 10px;border-radius:12px;background:var(--n-50);border:1px solid var(--n-200);font-size:12px;font-weight:700;line-height:1.25;text-align:center}
+.pass .stats .ic{display:inline-flex;color:var(--purple)}
+.pass .stats svg{width:18px;height:18px}
+.pass .btn{margin:auto 22px 22px}
+.pass.over{box-shadow:none;border-color:var(--n-300)}
+.pass.over:hover{transform:none;box-shadow:none}
+.pass.over .pass-top{background:var(--n-100);border-bottom-color:var(--n-300)}
+.pass.over .cal{border-color:var(--n-300)}.pass.over .cal i{background:var(--n-200);border-bottom-color:var(--n-300);color:var(--n-600)}
+.pass.over h3,.pass.over .cal b,.pass.over .pass-when strong,.pass.over li,.pass.over .stats span{color:var(--n-500)}
+.pass.over li .ic,.pass.over .stats .ic{color:var(--n-400)}
+.pass.over .btn{background:var(--n-200);color:var(--n-600);box-shadow:none;pointer-events:none;cursor:default}
+@media(min-width:1001px) and (max-width:1140px){.passes{gap:0 18px}.pass h3{font-size:19px}.pass-top,.pass .for,.pass ul{padding-left:18px;padding-right:18px}.pass .stats{margin-left:18px;margin-right:18px;gap:6px}.pass .stats span{font-size:11.5px}.pass .btn{margin-left:18px;margin-right:18px}}
+@media(prefers-reduced-motion:reduce){.pass{transition:none}.pass:hover{transform:none}}
 .price2{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;margin-top:44px}
 @media(max-width:860px){.price2{grid-template-columns:1fr}}
 .receipt{background:#fff;border:1px solid var(--n-200);border-radius:26px;padding:14px 28px;display:flex;flex-direction:column;justify-content:center}

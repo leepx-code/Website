@@ -1253,31 +1253,38 @@ pjm_body = f"""
 # Each card hides its button on its own from `until` (YYYY-MM-DD, India time). Update dates here when a session moves.
 # Global Remote Careers always first (Sambhav, 2026-12-14). The rest in date order, soonest first.
 MASTERCLASSES = [
-    dict(key='global', href='masterclass', until='2027-01-18', when='Sun 17 Jan 2027 · 10 AM IST',
+    dict(key='global', href='masterclass', until='2027-01-18', tint='lilac',
+         mon='JAN 2027', day='17', when1='Sunday', when2='10 AM IST · live',
          title='Unlock Global Remote Careers',
-         who='For anyone who wants to work with global companies, in any field.',
-         points=['Build an industry-ready profile and CV', 'Apply strategically and get shortlisted', 'Where legit remote jobs are actually posted'],
-         meta=[('hourglass','2 hours, live'),('gift','Freebies included'),('message-circle','Ask questions live')]),
-    dict(key='project', href='project-masterclass', until='2026-12-28', when='Sun 27 Dec 2026 · 2 PM IST',
-         title='Breaking into ₹30 LPA+ Global Project Management Roles in 2027',
-         who='For freshers, career switchers and professionals who want project management roles with global companies.',
-         points=['Break into project management from any background', 'Turn messy requirements into a project plan with AI', 'No PMP, MBA or coding needed to start'],
-         meta=[('hourglass','2 to 2.5 hours, live'),('gift','Starter kit'),('video','7-day replay')]),
-    dict(key='product', href='product-masterclass', until='2027-01-11', when='Sun 10 Jan 2027 · live on Zoom',
+         who='For anyone who wants to work with global companies.',
+         points=['An industry-ready profile and CV', 'Apply smart, get shortlisted', 'Where to find real remote jobs'],
+         stats=[('hourglass','2 hours'),('gift','Freebies'),('message-circle','Live Q&A')]),
+    dict(key='project', href='project-masterclass', until='2026-12-28', tint='amber',
+         mon='DEC 2026', day='27', when1='Sunday', when2='2 PM IST · on Zoom',
+         title='Breaking into ₹30 LPA+ Global Project Management Roles in 2027',
+         who='For freshers, career switchers and working professionals.',
+         points=['Break in from any background', 'Plan messy projects with AI', 'No PMP, MBA or coding needed'],
+         stats=[('hourglass','2 to 2.5 hrs'),('gift','Starter kit'),('video','7-day replay')]),
+    dict(key='product', href='product-masterclass', until='2027-01-11', tint='teal',
+         mon='JAN 2027', day='10', when1='Sunday', when2='Time to be announced',
          title='Breaking into Global Product Roles in 2027',
-         who='For freshers, career switchers and PMs who want product roles with global companies.',
-         points=['Break into product from the role you are in now', 'How AI fits a product manager’s daily workflow', 'Prioritise features and build roadmaps with AI'],
-         meta=[('hourglass','2 to 2.5 hours, live'),('gift','Starter kit'),('video','7-day replay')]),
+         who='For freshers, career switchers and working PMs.',
+         points=['Break in from your current role', 'AI in a PM’s daily workflow', 'Roadmaps and priorities with AI'],
+         stats=[('hourglass','2 to 2.5 hrs'),('gift','Starter kit'),('video','7-day replay')]),
 ]
 
+# Event-pass card: coloured top (calendar block + title), tear line, who, three short points, three-cell strip, button.
+# Keep each point short enough for one line and each `who` to about two lines so the cards stay even.
 def mc_card(m):
-    return (f'<div class="tier mc reveal" data-until="{m["until"]}">'
-            f'<span class="pop">{esc(m["when"])}</span>'
-            f'<h3>{esc(m["title"])}</h3><p class="for">{esc(m["who"])}</p>'
+    return (f'<article class="pass t-{m["tint"]} reveal" data-until="{m["until"]}">'
+            f'<div class="pass-top"><div class="pass-when"><span class="cal"><i>{esc(m["mon"])}</i><b>{esc(m["day"])}</b></span>'
+            f'<div><strong>{esc(m["when1"])}</strong><span>{esc(m["when2"])}</span></div></div>'
+            f'<h3>{esc(m["title"])}</h3></div>'
+            f'<p class="for">{esc(m["who"])}</p>'
             f'{ul(m["points"])}'
-            f'<div class="meta">{"".join(f"<span>{ic(i)}{esc(t)}</span>" for i, t in m["meta"])}</div>'
+            f'<div class="stats">{"".join(f"<span>{ic(i)}{esc(t)}</span>" for i, t in m["stats"])}</div>'
             f'<a class="btn btn-primary" href="{m["href"]}" data-pick="{m["key"]}">See this masterclass →</a>'
-            f'</div>')
+            f'</article>')
 
 HUB_TITLE = 'Live masterclasses with Shreya Mahendru · LeepX'
 HUB_DESC = 'Live masterclasses with Shreya Mahendru on project management, product roles and global remote careers. Pick the one that fits where you want to go.'
@@ -1368,7 +1375,7 @@ hub = HEAD.format(title=esc(HUB_TITLE), desc=esc(HUB_DESC)) + f"""<body data-pag
 
 <section class="sec" id="pick" style="padding-top:8px">
   <div class="wrap">
-    <div class="tiers mcs n{len(MASTERCLASSES)}">{''.join(mc_card(m) for m in MASTERCLASSES)}</div>
+    <div class="passes n{len(MASTERCLASSES)}">{''.join(mc_card(m) for m in MASTERCLASSES)}</div>
     <p class="note center">Not sure which one fits? {ASSESS}.</p>
   </div>
 </section>
@@ -1383,9 +1390,9 @@ hub = HEAD.format(title=esc(HUB_TITLE), desc=esc(HUB_DESC)) + f"""<body data-pag
   document.querySelectorAll('[data-ic]').forEach(e=>{{ e.innerHTML=LX.icon(e.dataset.ic,20); }});
   document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));
   // A session that has passed: grey the card and switch the button off.
-  document.querySelectorAll('.tier[data-until]').forEach(c=>{{
+  document.querySelectorAll('.pass[data-until]').forEach(c=>{{
     if(new Date() < new Date(c.dataset.until+'T00:00:00+05:30')) return;
-    c.classList.add('over'); c.querySelector('.pop').textContent='Session over';
+    c.classList.add('over'); c.querySelector('.pass-when div span').textContent='Session over';
     const b=c.querySelector('.btn'); b.textContent='Next date coming soon'; b.removeAttribute('href'); b.setAttribute('aria-disabled','true');
   }});
   document.querySelectorAll('a[data-pick]').forEach(a=>a.addEventListener('click',()=>{{ window.lxTrack&&lxTrack('masterclass_pick',{{which:a.dataset.pick}}); }}));
