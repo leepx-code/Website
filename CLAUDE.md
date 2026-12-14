@@ -32,7 +32,8 @@ Published automatically by GitHub Pages from `main` (see `.github/workflows/depl
 - "1,000+ mentees so far". Srishti's deals are "in talks", never "signed".
 - Prices and checkout links live in `tools/course-pages.py` (constants at the top of each course block) and `site/js/config.js`. Change both.
 - Floating "Upcoming Masterclass" button: `MASTERCLASS_URL` / `MASTERCLASS_UNTIL` in `config.js`. It opens the chooser (`masterclasses`). Hidden on all masterclass pages.
-- Masterclass chooser cards live in the `MASTERCLASSES` list in `tools/course-pages.py`. Keep them in date order, soonest first. Each has an `until` date; after it the card greys out and says "Next date coming soon". New masterclass = new body + `COURSES` entry + `MASTERCLASSES` card, then add the file to `tools/make-upload.sh` and a page code in `site/links.html` and `site/r.html`.
+- Masterclass chooser cards live in the `MASTERCLASSES` list in `tools/course-pages.py`. Global Remote Careers card always first, the rest in date order. Each has an `until` date; after it the card greys out and says "Next date coming soon". New masterclass = new body + `COURSES` entry + `MASTERCLASSES` card, then add the file to `tools/make-upload.sh` and a page code in `site/links.html` and `site/r.html`.
+- Masterclass titles use a lowercase i: "Breaking into …", never "Breaking Into".
 - Masterclass pages may reuse the learner quotes and DM screenshots from Shreya's earlier masterclasses (Sambhav's call, 2026-12-10). Label them as from earlier LeepX masterclasses, never as attendees of a session that has not happened yet.
 - Logos for tools are in `site/assets/logos/` (official marks only).
 

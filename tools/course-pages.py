@@ -1041,7 +1041,7 @@ pmc_body = f"""
 <section class="chero compact" id="top">
   <div class="wrap">
     <span class="eyebrow">Sunday, 10 January 2027 · live on Zoom</span>
-    <h1>Breaking Into <span class="hl">Global Product Roles</span> in 2027.</h1>
+    <h1>Breaking into <span class="hl">Global Product Roles</span> in 2027.</h1>
     <p class="lead">AI now helps with research, PRDs, prioritisation and roadmaps, and the people who learn to work with it will move faster than those who do not. One focused live session on breaking into product roles with global companies, from someone who has done it.</p>
     <div class="acts"><a class="btn btn-primary" href="{PMC_URL}" target="_blank" rel="noopener" data-buy="masterclass_pm">Reserve my spot →</a><a class="btn btn-ghost" href="#learn">See what you learn</a></div>
     <div class="chips">{chips([('hourglass','2 to 2.5 hours, live'),('gift','AI PM Starter Kit included'),('video','7-day replay')])}</div>
@@ -1139,7 +1139,7 @@ pjm_body = f"""
 <section class="chero compact" id="top">
   <div class="wrap">
     <span class="eyebrow">Sunday, 27 December 2026 · 2 PM IST · live on Zoom</span>
-    <h1>Breaking Into ₹30 LPA+ Global <span class="hl">Project Management</span> Roles in 2027.</h1>
+    <h1>Breaking into ₹30 LPA+ Global <span class="hl">Project Management</span> Roles in 2027.</h1>
     <p class="lead">Become an AI-enabled Project Manager in 2027. Build a high-paying, globally relevant career without necessarily needing a PMP, an MBA or a coding background. One focused live session with Shreya Mahendru.</p>
     <div class="acts"><a class="btn btn-primary" href="{PJM_URL}" target="_blank" rel="noopener" data-buy="masterclass_project">Reserve my spot →</a><a class="btn btn-ghost" href="#learn">See what you learn</a></div>
     <div class="chips">{chips([('hourglass','2 to 2.5 hours, live'),('gift','AI Project Manager Starter Kit'),('video','7-day replay')])}</div>
@@ -1251,23 +1251,23 @@ pjm_body = f"""
 
 # ===================================================================== MASTERCLASS CHOOSER (theleepx.com/masterclasses)
 # Each card hides its button on its own from `until` (YYYY-MM-DD, India time). Update dates here when a session moves.
-# Keep in date order, soonest first.
+# Global Remote Careers always first (Sambhav, 2026-12-14). The rest in date order, soonest first.
 MASTERCLASSES = [
-    dict(key='project', href='project-masterclass', until='2026-12-28', when='Sun 27 Dec 2026 · 2 PM IST',
-         title='Breaking Into ₹30 LPA+ Global Project Management Roles in 2027',
-         who='For freshers, career switchers and working professionals who want project management roles with global companies.',
-         points=['Break into project management from any background', 'Turn messy requirements into a project plan with AI', 'No PMP, MBA or coding needed to start'],
-         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
-    dict(key='product', href='product-masterclass', until='2027-01-11', when='Sun 10 Jan 2027 · live on Zoom',
-         title='Breaking Into Global Product Roles in 2027',
-         who='For freshers, career switchers and PMs who want product roles with global companies.',
-         points=['Break into product from the role you are in now', 'How AI fits a product manager’s daily workflow', 'Prioritise features and build roadmaps with AI'],
-         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
     dict(key='global', href='masterclass', until='2027-01-18', when='Sun 17 Jan 2027 · 10 AM IST',
          title='Unlock Global Remote Careers',
          who='For anyone who wants to work with global companies, in any field.',
          points=['Build an industry-ready profile and CV', 'Apply strategically and get shortlisted', 'Where legit remote jobs are actually posted'],
          meta='2 hours, live · freebies included'),
+    dict(key='project', href='project-masterclass', until='2026-12-28', when='Sun 27 Dec 2026 · 2 PM IST',
+         title='Breaking into ₹30 LPA+ Global Project Management Roles in 2027',
+         who='For freshers, career switchers and working professionals who want project management roles with global companies.',
+         points=['Break into project management from any background', 'Turn messy requirements into a project plan with AI', 'No PMP, MBA or coding needed to start'],
+         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
+    dict(key='product', href='product-masterclass', until='2027-01-11', when='Sun 10 Jan 2027 · live on Zoom',
+         title='Breaking into Global Product Roles in 2027',
+         who='For freshers, career switchers and PMs who want product roles with global companies.',
+         points=['Break into product from the role you are in now', 'How AI fits a product manager’s daily workflow', 'Prioritise features and build roadmaps with AI'],
+         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
 ]
 
 def mc_card(m):
@@ -1320,7 +1320,7 @@ COURSES = [
          final_cta='Reserve my spot →', final_href=MC_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass"', cta_href=MC_URL, body=mc_body,
          back_href='masterclasses', back_label='All masterclasses'),
     dict(file='product-masterclass.html', slug='masterclass_pm',
-         title='Breaking Into Global Product Roles in 2027 · live masterclass with Shreya Mahendru · LeepX',
+         title='Breaking into Global Product Roles in 2027 · live masterclass with Shreya Mahendru · LeepX',
          desc='Sunday, 10 January 2027, live on Zoom. One focused session on breaking into product roles with global companies and using AI in the product workflow. Starter kit and 7-day replay included.',
          cta_short='Reserve my spot →', mcta_small='Sun 10 Jan · live on Zoom',
          final_h='2027 can be the year you actually start preparing.',
@@ -1328,7 +1328,7 @@ COURSES = [
          final_cta='Reserve my spot →', final_href=PMC_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass_pm"', cta_href=PMC_URL, body=pmc_body,
          back_href='masterclasses', back_label='All masterclasses'),
     dict(file='project-masterclass.html', slug='masterclass_project',
-         title='Breaking Into ₹30 LPA+ Global Project Management Roles in 2027 · live masterclass with Shreya Mahendru · LeepX',
+         title='Breaking into ₹30 LPA+ Global Project Management Roles in 2027 · live masterclass with Shreya Mahendru · LeepX',
          desc='Sunday, 27 December 2026, 2 PM IST, live on Zoom. Become an AI-enabled Project Manager: career strategy, core project skills and practical AI in one focused session. Starter kit and 7-day replay included.',
          cta_short='Reserve my spot →', mcta_small='Sun 27 Dec · 2 PM IST · Zoom',
          final_h='Build the skills. Expand your career possibilities.',
