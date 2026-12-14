@@ -1017,6 +1017,23 @@ mc_body = f"""
 </section>
 """
 
+# Learner quotes and DM screenshots from Shreya's earlier masterclasses. Shared by the product and project masterclass pages.
+EARLIER_VOICES = f"""<section class="sec soft" id="voices">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">What our learners say</span><h2>Real people. Real turning points.</h2><p>From learners who attended Shreya’s earlier LeepX masterclasses.</p></div>
+  </div>
+  {quotes([
+    ('Learner','I always wanted to work with global companies, but I didn’t know where to start. Shreya gave me the right guidance, and today I feel confident applying for international opportunities.','Ananya','LeepX masterclass attendee',''),
+    ('Learner','The session was incredibly insightful and well-structured. Shreya’s teaching style is calm, patient and highly engaging, she addressed all our questions with clarity and care. I highly recommend this workshop to anyone actively seeking a job switch or upgrade.','Krushali','LeepX masterclass attendee',''),
+    ('Learner','I finally understood what recruiters are looking for. The feedback and mentorship helped me improve my profile and apply with confidence.','Jannet S.','LeepX masterclass attendee',''),
+    ('Learner','Thank you Shreya for all your insights and valuable feedback. Appreciate how you respected our time as well and were very careful and kind about every feedback you provided. Thanks again.','Karanpreet','LeepX masterclass attendee',''),
+  ])}
+  <div class="wrap"><p class="swipe center">Straight from the DMs · swipe →</p></div>
+  <div class="shots">{''.join(f'<img src="assets/course/mc-shot-{i}.jpg" alt="Learner message" loading="lazy" />' for i in range(1,6))}</div>
+  <div class="wrap"><p class="note center">Unedited screenshots, shared with permission. Names hidden for privacy. Individual results depend on individual effort. This masterclass does not guarantee a job.</p></div>
+</section>
+"""
+
 # ===================================================================== PRODUCT MANAGEMENT MASTERCLASS
 PMC_URL = 'https://academy.theleepx.com/web/checkout/6b125e590264753b29bd0964'
 
@@ -1085,20 +1102,7 @@ pmc_body = f"""
   </div>
 </section>
 
-<section class="sec soft" id="voices">
-  <div class="wrap">
-    <div class="head c"><span class="eyebrow">What our learners say</span><h2>Real people. Real turning points.</h2><p>From learners who attended Shreya’s earlier LeepX masterclasses.</p></div>
-  </div>
-  {quotes([
-    ('Learner','I always wanted to work with global companies, but I didn’t know where to start. Shreya gave me the right guidance, and today I feel confident applying for international opportunities.','Ananya','LeepX masterclass attendee',''),
-    ('Learner','The session was incredibly insightful and well-structured. Shreya’s teaching style is calm, patient and highly engaging, she addressed all our questions with clarity and care. I highly recommend this workshop to anyone actively seeking a job switch or upgrade.','Krushali','LeepX masterclass attendee',''),
-    ('Learner','I finally understood what recruiters are looking for. The feedback and mentorship helped me improve my profile and apply with confidence.','Jannet S.','LeepX masterclass attendee',''),
-    ('Learner','Thank you Shreya for all your insights and valuable feedback. Appreciate how you respected our time as well and were very careful and kind about every feedback you provided. Thanks again.','Karanpreet','LeepX masterclass attendee',''),
-  ])}
-  <div class="wrap"><p class="swipe center">Straight from the DMs · swipe →</p></div>
-  <div class="shots">{''.join(f'<img src="assets/course/mc-shot-{i}.jpg" alt="Learner message" loading="lazy" />' for i in range(1,6))}</div>
-  <div class="wrap"><p class="note center">Unedited screenshots, shared with permission. Names hidden for privacy. Individual results depend on individual effort. This masterclass does not guarantee a job.</p></div>
-</section>
+{EARLIER_VOICES}
 
 <section class="sec" id="host">
   <div class="wrap host">
@@ -1128,19 +1132,142 @@ pmc_body = f"""
 </section>
 """
 
+# ===================================================================== PROJECT MANAGEMENT MASTERCLASS
+PJM_URL = 'https://academy.theleepx.com/web/checkout/6b1f847e0a8643df862d5e58'
+
+pjm_body = f"""
+<section class="chero compact" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Sunday, 27 December 2026 · 2 PM IST · live on Zoom</span>
+    <h1>Breaking Into ₹30 LPA+ Global <span class="hl">Project Management</span> Roles in 2027.</h1>
+    <p class="lead">Become an AI-enabled Project Manager in 2027. Build a high-paying, globally relevant career without necessarily needing a PMP, an MBA or a coding background. One focused live session with Shreya Mahendru.</p>
+    <div class="acts"><a class="btn btn-primary" href="{PJM_URL}" target="_blank" rel="noopener" data-buy="masterclass_project">Reserve my spot →</a><a class="btn btn-ghost" href="#learn">See what you learn</a></div>
+    <div class="chips">{chips([('hourglass','2 to 2.5 hours, live'),('gift','AI Project Manager Starter Kit'),('video','7-day replay')])}</div>
+  </div>
+</section>
+
+<section class="sec" id="learn">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">What you will learn</span><h2>Not another theoretical Project Management workshop.</h2><p>No session spent on the five phases of a project lifecycle, definitions from a PMP textbook, or a generic list of AI tools you could have Googled. Career strategy, core Project Management skills, real-world business situations and practical AI applications in one focused session, so you know not just what to learn, but why it matters, how to apply it and where it could take your career.</p></div>
+    {rail([
+      ('compass','Breaking into Project Management','From different industries, educational backgrounds and existing roles'),
+      ('trending-up','The skills that move you up','From coordinator and associate-level roles to management and leadership'),
+      ('globe','Positioning yourself for global and remote roles','How to stand in line for high-paying opportunities'),
+      ('briefcase','How projects are actually run','Planned, executed and managed in modern organisations'),
+      ('bot','From ambiguous requirements to a plan','Using AI to turn business requirements into structured, actionable project plans'),
+      ('target','AI across the whole project','Estimation, timelines, risk management, documentation and stakeholder communication'),
+      ('wrench','Tools and workflows you can use right away','Without knowing how to code')])}
+  </div>
+</section>
+
+<section class="sec soft" id="why">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Why project management</span><h2>Why consider a career in Project Management in 2027?</h2><p>AI can now assist with planning, documentation, estimation, risk identification, stakeholder communication and reporting. The value of a Project Manager is shifting from coordinating work to making better decisions and driving outcomes with AI.</p></div>
+    {inc([
+      ('globe','High-paying global and remote roles','Access to career opportunities with companies worldwide'),
+      ('graduation-cap','No MBA, PMP, technical degree or coding required','A career path that does not necessarily need any of them'),
+      ('refresh-cw','Skills that transfer','Across technology, healthcare, education, finance, marketing, consulting, e-commerce and more'),
+      ('rocket','A way in from where you are','From operations, sales, marketing, customer support, administration and other backgrounds'),
+      ('award','A pathway to leadership','Programme management, product management, business operations and leadership roles'),
+      ('bot','AI and automation on your side','Manage increasingly complex work more efficiently')])}
+  </div>
+</section>
+
+<section class="sec" id="paths">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Where it can take you</span><h2>One skill set. Multiple career pathways.</h2><p>Project Management helps even if your eventual job title is not Project Manager. Taking an idea, giving it structure, aligning people and turning it into an outcome is valuable in almost every business.</p></div>
+    <div class="skills reveal" style="justify-content:center"><span class="l">Roles it opens</span>{chips([('folder','Project Coordinator'),('briefcase','Project Manager'),('package','Delivery Manager'),('settings','Implementation Manager'),('compass','Program Manager'),('building','Business Operations Manager'),('refresh-cw','Product Operations Manager'),('laptop','Digital Project Manager'),('chart-bar','PMO Analyst'),('target','Product Manager')])}</div>
+    <p class="note center">You do not necessarily need to start your career from scratch. Your existing industry knowledge, professional experience and transferable skills could become your biggest advantages.</p>
+  </div>
+</section>
+
+<section class="sec lilac" id="kit">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Included with your registration</span><h2>The AI Project Manager Starter Kit.</h2><p>Yours with your seat, to keep using after the session.</p></div>
+    {inc([
+      ('map-pin','Project Management Career Roadmap','From breaking into the industry to senior management and leadership roles'),
+      ('wrench','AI Tools Directory','Tools for each stage of the project lifecycle, from planning and execution to reporting and automation'),
+      ('bot','Project Management Prompt Library','AI prompts for planning, work breakdown structures, estimation, risks, stakeholder communication and status reports'),
+      ('folder','Project Management Template Pack','Templates for project planning, risk registers, stakeholder mapping and status reports'),
+      ('square-check','Project Manager Skills Checklist','Identify your transferable skills and the gaps to close to become industry-ready'),
+      ('video','7-day Replay Access','Revisit the session and practise at your own pace')])}
+  </div>
+</section>
+
+<section class="sec" id="fit">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Be honest with yourself</span><h2>Who this masterclass is and is not for.</h2></div>
+    <div class="fornot">
+      <div class="fn yes reveal"><h3>{ic('check')} This is for you if</h3>{ul([
+        'You are a fresher or student looking beyond conventional entry-level opportunities',
+        'You are switching from operations, sales, marketing, customer support or another non-technical role',
+        'You are a working Project Manager who wants AI in your existing workflows',
+        'You already manage projects informally and want to turn that into a career',
+        'You want to unlock global and remote career opportunities',
+        'You are returning to work after a career gap'])}</div>
+      <div class="fn no reveal"><h3>{ic('circle-off')} This is not for you if</h3>{ul([
+        'You want project lifecycle theory read out from a PMP textbook',
+        'You want a generic list of AI tools',
+        'You are not yet comfortable with basic digital tools like Google Workspace',
+        'You expect a full course: this is one standalone session',
+        'You expect one session to guarantee a high-paying job'],'circle-off')}</div>
+    </div>
+  </div>
+</section>
+
+{EARLIER_VOICES}
+<section class="sec" id="host">
+  <div class="wrap host">
+    <img class="reveal" src="assets/course/mc-shreya.jpg" alt="Shreya Mahendru" />
+    <div>
+      <div class="head"><span class="eyebrow">Meet your host</span><h2>Taught by Shreya Mahendru.</h2></div>
+      {ticks([
+        ('Unlocked roles paying ₹30 LPA, then ₹50 LPA opportunities, without an MBA, a PMP certification or a coding background',''),
+        ('Has led complex projects for global companies, with clients and products reaching millions of users',''),
+        ('Has worked with Domino’s, NASA, Labster, Steer Health, Sweathead and more',''),
+        ('Most recently in a high-paying Product Leadership role at a US company, working remotely',''),
+        ('Has seen first-hand what Generative and Agentic AI are already changing in project and product management','')])}
+      <p class="note">These numbers are not a promise of what everyone will earn. They are an example of what is possible when you build relevant skills, position yourself well and look beyond conventional career pathways.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" id="faq">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow">Questions, answered</span><h2>Questions about the masterclass.</h2></div>
+    {faq([
+      ('When is it, and how long?','Sunday, 27 December 2026 at 2 PM IST, live on Zoom. The session runs about 2 to 2.5 hours and includes a live Q&A.'),
+      ('Do I need prior Project Management experience?','No. The session is beginner-friendly and equally relevant for working professionals. You should be comfortable using basic digital tools such as Google Workspace.'),
+      ('Do I need an MBA or PMP certification to become a Project Manager?','Not necessarily. Certain organisations and industries value these qualifications, but many roles also place considerable importance on practical skills, relevant experience, communication and execution.'),
+      ('Do I need to know how to code?','No. We explore AI tools and workflows that can be used without a coding background.'),
+      ('Can I move into Project Management from a non-technical background?','Yes. Skills from operations, marketing, sales, customer success, administration and other functions can be highly transferable to Project Management.'),
+      ('Will we actually use AI during the session?','Yes. We explore practical applications of AI in Project Management rather than simply discussing tools and their features.'),
+      ('What if I cannot attend live?','The session replay is available to registered participants for seven days.'),
+      ('Is this the full course?','No. This is a standalone masterclass designed to give you career clarity, practical exposure and a starting point for becoming an AI-enabled Project Manager.'),
+      ('Will this masterclass guarantee me a high-paying job?','No. The session gives you direction, practical knowledge and resources. Your career outcomes depend on your experience, skills, positioning and continued effort.')])}
+  </div>
+</section>
+"""
+
 # ===================================================================== MASTERCLASS CHOOSER (theleepx.com/masterclasses)
 # Each card hides its button on its own from `until` (YYYY-MM-DD, India time). Update dates here when a session moves.
+# Keep in date order, soonest first.
 MASTERCLASSES = [
-    dict(key='global', href='masterclass', until='2027-01-18', when='Sun 17 Jan 2027 · 10 AM IST',
-         title='Unlock Global Remote Careers',
-         who='For anyone who wants to work with global companies, in any field.',
-         points=['Build an industry-ready profile and CV', 'Apply strategically and get shortlisted', 'Where legit remote jobs are actually posted'],
-         meta='2 hours, live · freebies included'),
+    dict(key='project', href='project-masterclass', until='2026-12-28', when='Sun 27 Dec 2026 · 2 PM IST',
+         title='Breaking Into ₹30 LPA+ Global Project Management Roles in 2027',
+         who='For freshers, career switchers and working professionals who want project management roles with global companies.',
+         points=['Break into project management from any background', 'Turn messy requirements into a project plan with AI', 'No PMP, MBA or coding needed to start'],
+         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
     dict(key='product', href='product-masterclass', until='2027-01-11', when='Sun 10 Jan 2027 · live on Zoom',
          title='Breaking Into Global Product Roles in 2027',
          who='For freshers, career switchers and PMs who want product roles with global companies.',
          points=['Break into product from the role you are in now', 'How AI fits a product manager’s daily workflow', 'Prioritise features and build roadmaps with AI'],
          meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
+    dict(key='global', href='masterclass', until='2027-01-18', when='Sun 17 Jan 2027 · 10 AM IST',
+         title='Unlock Global Remote Careers',
+         who='For anyone who wants to work with global companies, in any field.',
+         points=['Build an industry-ready profile and CV', 'Apply strategically and get shortlisted', 'Where legit remote jobs are actually posted'],
+         meta='2 hours, live · freebies included'),
 ]
 
 def mc_card(m):
@@ -1153,7 +1280,7 @@ def mc_card(m):
             f'</div>')
 
 HUB_TITLE = 'Live masterclasses with Shreya Mahendru · LeepX'
-HUB_DESC = 'Two live masterclasses with Shreya Mahendru: Unlock Global Remote Careers, and Breaking Into Global Product Roles in 2027. Pick the one that fits where you want to go.'
+HUB_DESC = 'Live masterclasses with Shreya Mahendru on project management, product roles and global remote careers. Pick the one that fits where you want to go.'
 
 COURSES = [
     dict(file='remote-launchpad.html', slug='launchpad',
@@ -1200,6 +1327,14 @@ COURSES = [
          final_p='Not another year of saving career advice, bookmarking AI tools and wondering what your next move should be. Start with one Sunday.',
          final_cta='Reserve my spot →', final_href=PMC_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass_pm"', cta_href=PMC_URL, body=pmc_body,
          back_href='masterclasses', back_label='All masterclasses'),
+    dict(file='project-masterclass.html', slug='masterclass_project',
+         title='Breaking Into ₹30 LPA+ Global Project Management Roles in 2027 · live masterclass with Shreya Mahendru · LeepX',
+         desc='Sunday, 27 December 2026, 2 PM IST, live on Zoom. Become an AI-enabled Project Manager: career strategy, core project skills and practical AI in one focused session. Starter kit and 7-day replay included.',
+         cta_short='Reserve my spot →', mcta_small='Sun 27 Dec · 2 PM IST · Zoom',
+         final_h='Build the skills. Expand your career possibilities.',
+         final_p='2027 can be another year of collecting certifications and bookmarking AI tools, or the year you start building a skill set that opens up new possibilities. Start with one Sunday.',
+         final_cta='Reserve my spot →', final_href=PJM_URL, final_attrs='target="_blank" rel="noopener" data-buy="masterclass_project"', cta_href=PJM_URL, body=pjm_body,
+         back_href='masterclasses', back_label='All masterclasses'),
 ]
 
 for c in COURSES:
@@ -1227,13 +1362,13 @@ hub = HEAD.format(title=esc(HUB_TITLE), desc=esc(HUB_DESC)) + f"""<body data-pag
   <div class="wrap">
     <span class="eyebrow">Live masterclasses with Shreya Mahendru</span>
     <h1>Pick your <span class="hl">masterclass.</span></h1>
-    <p class="lead">Two live sessions, two different goals. Choose the one that matches where you want to go.</p>
+    <p class="lead">Live sessions with Shreya, each for a different goal. Choose the one that matches where you want to go.</p>
   </div>
 </section>
 
 <section class="sec" id="pick" style="padding-top:8px">
   <div class="wrap">
-    <div class="tiers mcs">{''.join(mc_card(m) for m in MASTERCLASSES)}</div>
+    <div class="tiers mcs n{len(MASTERCLASSES)}">{''.join(mc_card(m) for m in MASTERCLASSES)}</div>
     <p class="note center">Not sure which one fits? {ASSESS}.</p>
   </div>
 </section>

@@ -185,6 +185,7 @@
 .tiers.mcs{margin-top:28px}
 .tier.mc{padding-top:38px}
 @media(min-width:861px){.tier.mc h3{min-height:2.45em}}
+@media(min-width:1001px){.tiers.mcs.n3{grid-template-columns:repeat(3,1fr)}.tiers.mcs.n3 .tier.mc{padding:38px 24px 26px}.tiers.mcs.n3 .tier.mc h3{font-size:20px;line-height:1.22;min-height:4.9em}.tiers.mcs.n3 .tier.mc .for{min-height:6em}}
 @media(max-width:860px){.tiers.mcs{gap:34px}}
 .tier.mc .meta{margin-top:auto;padding-top:22px;font-family:'JetBrains Mono',monospace;font-size:12.5px;font-weight:700;color:var(--n-600);line-height:1.5}
 .tier.mc.over{background:var(--n-50)}

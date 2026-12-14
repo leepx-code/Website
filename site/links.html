@@ -83,6 +83,7 @@
           <option value="masterclasses">Masterclass chooser (both)</option>
           <option value="masterclass">Global Remote Careers masterclass</option>
           <option value="product-masterclass">Product Roles masterclass</option>
+          <option value="project-masterclass">Project Management masterclass</option>
         </select>
       </div>
       <div>
@@ -140,7 +141,7 @@
   var name=$('name'),page=$('page'),source=$('source'),medium=$('medium'),out=$('out'),outLong=$('outLong'),copy=$('copy'),copyLong=$('copyLong'),save=$('save'),ok=$('ok'),list=$('list'),slugPreview=$('slugPreview');
   var KEY='lx_links';
   // Short codes understood by r.html. Keep both files in sync.
-  var PAGE={'':'h','assess':'a','remote-launchpad':'lp','ai-project-manager':'pm','social-media-manager':'smm','virtual-assistant':'va','masterclass':'mc','masterclasses':'mcs','product-masterclass':'pmc'};
+  var PAGE={'':'h','assess':'a','remote-launchpad':'lp','ai-project-manager':'pm','social-media-manager':'smm','virtual-assistant':'va','masterclass':'mc','masterclasses':'mcs','product-masterclass':'pmc','project-masterclass':'pjc'};
   var SRC={instagram:'ig',linkedin:'li',youtube:'yt',whatsapp:'wa',email:'em'};
   var MED={reel:'reel',story:'story',bio:'bio',post:'post',dm:'dm',newsletter:'nl'};
   function slug(s){return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40)}
