@@ -1257,17 +1257,17 @@ MASTERCLASSES = [
          title='Unlock Global Remote Careers',
          who='For anyone who wants to work with global companies, in any field.',
          points=['Build an industry-ready profile and CV', 'Apply strategically and get shortlisted', 'Where legit remote jobs are actually posted'],
-         meta='2 hours, live · freebies included'),
+         meta=[('hourglass','2 hours, live'),('gift','Freebies included'),('message-circle','Ask questions live')]),
     dict(key='project', href='project-masterclass', until='2026-12-28', when='Sun 27 Dec 2026 · 2 PM IST',
          title='Breaking into ₹30 LPA+ Global Project Management Roles in 2027',
-         who='For freshers, career switchers and working professionals who want project management roles with global companies.',
+         who='For freshers, career switchers and professionals who want project management roles with global companies.',
          points=['Break into project management from any background', 'Turn messy requirements into a project plan with AI', 'No PMP, MBA or coding needed to start'],
-         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
+         meta=[('hourglass','2 to 2.5 hours, live'),('gift','Starter kit'),('video','7-day replay')]),
     dict(key='product', href='product-masterclass', until='2027-01-11', when='Sun 10 Jan 2027 · live on Zoom',
          title='Breaking into Global Product Roles in 2027',
          who='For freshers, career switchers and PMs who want product roles with global companies.',
          points=['Break into product from the role you are in now', 'How AI fits a product manager’s daily workflow', 'Prioritise features and build roadmaps with AI'],
-         meta='2 to 2.5 hours, live · starter kit and 7-day replay'),
+         meta=[('hourglass','2 to 2.5 hours, live'),('gift','Starter kit'),('video','7-day replay')]),
 ]
 
 def mc_card(m):
@@ -1275,7 +1275,7 @@ def mc_card(m):
             f'<span class="pop">{esc(m["when"])}</span>'
             f'<h3>{esc(m["title"])}</h3><p class="for">{esc(m["who"])}</p>'
             f'{ul(m["points"])}'
-            f'<p class="meta">{esc(m["meta"])}</p>'
+            f'<div class="meta">{"".join(f"<span>{ic(i)}{esc(t)}</span>" for i, t in m["meta"])}</div>'
             f'<a class="btn btn-primary" href="{m["href"]}" data-pick="{m["key"]}">See this masterclass →</a>'
             f'</div>')
 
